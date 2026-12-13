@@ -1,0 +1,14 @@
+*.exe
+*.zip
+*.log
+*.srt
+*.db
+*.sqlite*
+*.json
+*.env
+*.key
+*.pfx
+**/*WebView2*/
+**/User Data/
+**/bin/
+**/obj/
