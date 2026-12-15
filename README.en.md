@@ -1,8 +1,8 @@
 # SunoMamire-Win + SunoTakumi-Simple
 
-[日本語](README.md) · [Automatic subtitles](docs/SRT.en.md) · [Change log](CHANGELOG.md) · [v0.0.82](releases/v0.0.82/RELEASE.md)
+[日本語](README.md) · [Automatic subtitles](docs/SRT.en.md) · [Change log](CHANGELOG.md) · [v0.0.83](releases/v0.0.83/RELEASE.md)
 
-**[Download for Windows · v0.0.82 (x64 ZIP)](https://github.com/cyfomix-ui/SunoMamire/releases/download/v0.0.82/SunoMamire-Win-v0.0.82-win-x64.zip)** · [All releases](https://github.com/cyfomix-ui/SunoMamire/releases)
+**[Download for Windows · v0.0.83 (x64 ZIP)](https://github.com/cyfomix-ui/SunoMamire/releases/download/v0.0.83/SunoMamire-Win-v0.0.83-win-x64.zip)** · [All releases](https://github.com/cyfomix-ui/SunoMamire/releases)
 
 Listen to your Suno songs with synchronized lyrics in **Mamire**, then open **Takumi** to draft your next song. Both Windows apps run from one executable. This is an independent client unaffiliated with Suno.
 
@@ -16,7 +16,7 @@ Left: Mamire playing [“This Wait Time II” by Cyfomix](https://suno.com/@cyfo
 ## Install
 
 1. We recommend Windows 11 x64. Install the [WebView2 Evergreen Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/) if missing.
-2. Under **Releases → v0.0.82 → Assets** on GitHub, choose `SunoMamire-Win-v0.0.82-win-x64.zip` and extract all files. If you already extracted the package, continue below.
+2. Under **Releases → v0.0.83 → Assets** on GitHub, choose `SunoMamire-Win-v0.0.83-win-x64.zip` and extract all files. If you already extracted the package, continue below.
 3. Double-click `SunoMamire-Win.exe`. Playback and composition require neither Python nor a separate .NET installation. To update, close both apps and extract the new release to a fresh folder.
 
 ## Language and updates
@@ -42,6 +42,8 @@ To use existing subtitles, select the song and choose the SRT file in Settings (
 Each SRT line shows its start time in minutes and seconds from the beginning of the song. The timestamps stay the same size when you enlarge the lyrics. Turn **Follow** off to scroll freely and back on to return to the current line. Lyrics without SRT timing stay in place.
 
 ## Compose in Takumi
+
+Takumi checks your Suno account before submitting a request. If Suno has not returned song IDs, restarting or reconnecting will not resend the request. **Check your Suno library before choosing Resend request.** If Suno did not accept the original request, resending will use credits.
 
 Use the menu beside **Create on Suno** to choose a model. **Auto** uses Suno’s default. Available models depend on your account and may include v6.1 and v6.1-wild. Your selection survives clearing the form and restarting the app. If your saved model is unavailable, choose Auto or another available model.
 
