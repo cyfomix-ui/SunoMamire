@@ -6,6 +6,7 @@
 
 | Version | 日本語 | English |
 |---|---|---|
+| [0.0.82](releases/v0.0.82/RELEASE.md) | Takumiで作曲モデルを選択・保存。Mamireからプランとモデル情報を引き継ぎ、再認証の自動表示を起動時の一度に限定 | Choose and remember a model in Takumi. Share plan and model details from Mamire and limit automatic reauthorization prompts to once at startup |
 | [0.0.77](releases/v0.0.77/RELEASE.md) | 歌詞欄と別窓にSRTの行ごとの開始時刻を表示。チェック欄の名称を「追随」に変更 | Added fixed-size timestamps to both lyrics views and shortened the Japanese Follow label |
 | 0.0.76 | 歌詞の自動スクロールと強調を切り替える設定を追加 | Added a switch for scrolling and highlighting timed lyrics |
 | 0.0.75 | いいねを即時表示し、再生中の変更は曲の終了・停止・切替時に送信 | Likes appear immediately and sync when the track ends, stops or changes |
