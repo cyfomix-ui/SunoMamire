@@ -1,8 +1,8 @@
 # SunoMamire-Win + SunoTakumi-Simple
 
-[日本語](README.md) · [Automatic subtitles](docs/SRT.en.md) · [Change log](CHANGELOG.md) · [v0.0.72](releases/v0.0.72/RELEASE.md)
+[日本語](README.md) · [Automatic subtitles](docs/SRT.en.md) · [Change log](CHANGELOG.md) · [v0.0.77](releases/v0.0.77/RELEASE.md)
 
-**[Download for Windows · v0.0.72 (x64 ZIP)](https://github.com/cyfomix-ui/SunoMamire/releases/download/v0.0.72/SunoMamire-Win-v0.0.72-win-x64.zip)** · [All releases](https://github.com/cyfomix-ui/SunoMamire/releases)
+**[Download for Windows · v0.0.77 (x64 ZIP)](https://github.com/cyfomix-ui/SunoMamire/releases/download/v0.0.77/SunoMamire-Win-v0.0.77-win-x64.zip)** · [All releases](https://github.com/cyfomix-ui/SunoMamire/releases)
 
 Listen to your Suno songs with synchronized lyrics in **Mamire**, then open **Takumi** to draft your next song. Both Windows apps run from one executable. This is an independent client unaffiliated with Suno.
 
@@ -16,7 +16,7 @@ Left: Mamire playing [“This Wait Time II” by Cyfomix](https://suno.com/@cyfo
 ## Install
 
 1. We recommend Windows 11 x64. Install the [WebView2 Evergreen Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/) if missing.
-2. Under **Releases → v0.0.72 → Assets** on GitHub, choose `SunoMamire-Win-v0.0.72-win-x64.zip` and extract all files. If you already extracted the package, continue below.
+2. Under **Releases → v0.0.77 → Assets** on GitHub, choose `SunoMamire-Win-v0.0.77-win-x64.zip` and extract all files. If you already extracted the package, continue below.
 3. Double-click `SunoMamire-Win.exe`. Playback and composition require neither Python nor a separate .NET installation. To update, close both apps and extract the new release to a fresh folder.
 
 ## Language and updates
@@ -38,6 +38,8 @@ Finish playback, transcription and song creation first. Close other copies of Ma
 Click **▶** beside the lyrics to open a separate window that follows track changes. Drag its edges to resize or use Ctrl + mouse wheel to adjust text size. Click ▶ again or close the window to dismiss it.
 
 To use existing subtitles, select the song and choose the SRT file in Settings (SRTを選ぶ). Timed lyrics scroll and highlight the current line in green. For automatic transcription, follow the [SRT guide](docs/SRT.en.md).
+
+Each SRT line shows its start time in minutes and seconds from the beginning of the song. The timestamps stay the same size when you enlarge the lyrics. Turn **Follow** off to scroll freely and back on to return to the current line. Lyrics without SRT timing stay in place.
 
 ## Compose in Takumi
 

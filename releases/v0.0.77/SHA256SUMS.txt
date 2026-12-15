@@ -1,0 +1,2 @@
+4f7937e580dfb4ed72a349fb52ad1638ac8e6bcc13c4d195761c60f4e3359dd3  SunoMamire-Win.exe
+4095430c40c3ba6a41b80d34dc8925de80f6f2c58b90676f1042a1aaac4f0454  SunoMamire-Win-v0.0.77-win-x64.zip

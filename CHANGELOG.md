@@ -2,10 +2,15 @@
 
 [日本語](README.md) · [English](README.en.md)
 
-2026-12-13 · Windows x64 · 主な変更 / Selected changes
+2026-12-15 · Windows x64 · 主な変更 / Selected changes
 
 | Version | 日本語 | English |
 |---|---|---|
+| [0.0.77](releases/v0.0.77/RELEASE.md) | 歌詞欄と別窓にSRTの行ごとの開始時刻を表示。チェック欄の名称を「追随」に変更 | Added fixed-size timestamps to both lyrics views and shortened the Japanese Follow label |
+| 0.0.76 | 歌詞の自動スクロールと強調を切り替える設定を追加 | Added a switch for scrolling and highlighting timed lyrics |
+| 0.0.75 | いいねを即時表示し、再生中の変更は曲の終了・停止・切替時に送信 | Likes appear immediately and sync when the track ends, stops or changes |
+| 0.0.74 | 音声の先読みを要求し、歌詞の自動追随をSRTのある曲に限定 | Requested audio preloading and limited automatic lyric tracking to SRT tracks |
+| 0.0.73 | 曲間のリスト保存をバックグラウンド化し、字幕生成のCPU使用を抑制 | Moved playlist saves off the playback thread and reduced CPU use during transcription |
 | [0.0.72](releases/v0.0.72/RELEASE.md) | 両アプリの英語表示を拡充。確認ダイアログ付きのGitHub更新機能を追加 | Expanded English UI support and added user-confirmed GitHub updates |
 | [0.0.71](releases/v0.0.71/RELEASE.md) | 公式プレイヤーの初期化で録音が中止される問題を修正。曲名にSRTの状態と理由を表示 | Reduced false recording cancellations at player startup. Added subtitle status and diagnostics |
 | 0.0.70 | 曲の終了後に別プロセスで字幕を生成・保存 | Moved post-playback subtitle processing and saving to a worker |
