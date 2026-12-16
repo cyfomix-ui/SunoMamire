@@ -1,8 +1,8 @@
 # SunoMamire-Win + SunoTakumi-Simple
 
-[日本語](README.md) · [Automatic subtitles](docs/SRT.en.md) · [Change log](CHANGELOG.md) · [v0.0.83](releases/v0.0.83/RELEASE.md)
+[日本語](README.md) · [Automatic subtitles](docs/SRT.en.md) · [Change log](CHANGELOG.md) · [v0.0.85](releases/v0.0.85/RELEASE.md)
 
-**[Download for Windows · v0.0.83 (x64 ZIP)](https://github.com/cyfomix-ui/SunoMamire/releases/download/v0.0.83/SunoMamire-Win-v0.0.83-win-x64.zip)** · [All releases](https://github.com/cyfomix-ui/SunoMamire/releases)
+**[Download for Windows · v0.0.85 (x64 ZIP)](https://github.com/cyfomix-ui/SunoMamire/releases/download/v0.0.85/SunoMamire-Win-v0.0.85-win-x64.zip)** · [All releases](https://github.com/cyfomix-ui/SunoMamire/releases)
 
 Listen to your Suno songs with synchronized lyrics in **Mamire**, then open **Takumi** to draft your next song. Both Windows apps run from one executable. This is an independent client unaffiliated with Suno.
 
@@ -16,7 +16,7 @@ Left: Mamire playing [“This Wait Time II” by Cyfomix](https://suno.com/@cyfo
 ## Install
 
 1. We recommend Windows 11 x64. Install the [WebView2 Evergreen Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/) if missing.
-2. Under **Releases → v0.0.83 → Assets** on GitHub, choose `SunoMamire-Win-v0.0.83-win-x64.zip` and extract all files. If you already extracted the package, continue below.
+2. Under **Releases → v0.0.85 → Assets** on GitHub, choose `SunoMamire-Win-v0.0.85-win-x64.zip` and extract all files. If you already extracted the package, continue below.
 3. Double-click `SunoMamire-Win.exe`. Playback and composition require neither Python nor a separate .NET installation. To update, close both apps and extract the new release to a fresh folder.
 
 ## Language and updates
@@ -47,7 +47,7 @@ Takumi checks your Suno account before submitting a request. If Suno has not ret
 
 Use the menu beside **Create on Suno** to choose a model. **Auto** uses Suno’s default. Available models depend on your account and may include v6.1 and v6.1-wild. Your selection survives clearing the form and restarting the app. If your saved model is unavailable, choose Auto or another available model.
 
-The upper right shows your plan and remaining credits. “Cached” means Takumi is using saved information. Click the plan to refresh. When launched from Mamire, Takumi shares its connection. If Suno requires renewed authorization, Mamire can prompt once at startup. If you close the prompt, you can sign in later from Mamire’s settings.
+The upper right shows your plan and remaining credits. “Cached” means Takumi is using saved information. Click the plan to refresh. When launched from Mamire, Takumi shares its connection. Mamire tries to renew your session before it expires. If Suno requires you to sign in again at startup or during use, Mamire opens its built-in browser. The same expiry will only prompt you once during use. If you close the window, you can sign in later from Mamire settings.
 
 - **Start from a song** — Right-click its title in the list and choose **Use this song in Takumi**.
 - **Start fresh** — Right-click a blank area in Mamire and choose **New song in Takumi**.

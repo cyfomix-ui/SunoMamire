@@ -1,8 +1,8 @@
 # SunoMamire-Win ＋ SunoTakumi-Simple
 
-[English](README.en.md) · [自動字幕のセットアップ](docs/SRT.md) · [更新履歴](CHANGELOG.md) · [v0.0.83](releases/v0.0.83/RELEASE.md)
+[English](README.en.md) · [自動字幕のセットアップ](docs/SRT.md) · [更新履歴](CHANGELOG.md) · [v0.0.85](releases/v0.0.85/RELEASE.md)
 
-**[Windows版をダウンロード · v0.0.83 (x64 ZIP)](https://github.com/cyfomix-ui/SunoMamire/releases/download/v0.0.83/SunoMamire-Win-v0.0.83-win-x64.zip)** · [リリース一覧](https://github.com/cyfomix-ui/SunoMamire/releases)
+**[Windows版をダウンロード · v0.0.85 (x64 ZIP)](https://github.com/cyfomix-ui/SunoMamire/releases/download/v0.0.85/SunoMamire-Win-v0.0.85-win-x64.zip)** · [リリース一覧](https://github.com/cyfomix-ui/SunoMamire/releases)
 
 Sunoの曲を歌詞と一緒に楽しみ、気に入った曲から次の曲のアイデアを練るためのWindowsアプリです。再生用の **Mamire** と作曲用の **Takumi** を1本のEXEにまとめています。Suno公式アプリではありません。
 
@@ -16,7 +16,7 @@ Sunoの曲を歌詞と一緒に楽しみ、気に入った曲から次の曲の�
 ## インストール
 
 1. Windows 11 x64を推奨します。[WebView2 Evergreen ランタイム](https://developer.microsoft.com/ja-jp/microsoft-edge/webview2/) がない場合は先にインストールします。
-2. GitHubの **Releases → v0.0.83 → Assets** で配布用の `SunoMamire-Win-v0.0.83-win-x64.zip` を選び、任意のフォルダーにすべて展開します。展開済みの方は次へ進んでください。
+2. GitHubの **Releases → v0.0.85 → Assets** で配布用の `SunoMamire-Win-v0.0.85-win-x64.zip` を選び、任意のフォルダーにすべて展開します。展開済みの方は次へ進んでください。
 3. `SunoMamire-Win.exe` をダブルクリックします。通常の再生や作曲にPythonや別途の.NETインストールは不要です。更新時は両アプリを終了し、新版を別フォルダーに展開してください。
 
 ## 表示言語とアップデート
@@ -47,7 +47,7 @@ Takumiは送信前にSunoのアカウントを確認します。曲IDを受け�
 
 「SUNO作成」の左でモデルを選べます。初期値の **Auto** はSuno側の既定モデルを使います。v6.1やv6.1-wildなど、候補は接続先によって異なります。選択はすぐに保存され、作成条件のクリアや再起動後も残ります。選んだモデルが使えない場合は、Autoまたは利用可能なモデルを選び直してください。
 
-右上にプランと残クレジットが表示されます。「前回」は保存した情報を使用中という意味です。プラン表示を押すと再取得できます。Mamireから開いた場合は起動時の接続情報を引き継ぎます。Sunoが再認証を求めた場合、Mamireの起動時に一度だけ認証画面が開きます。閉じた場合は、必要なときにMamireの設定からサインインできます。
+右上にプランと残クレジットが表示されます。「前回」は保存した情報を使用中という意味です。プラン表示を押すと再取得できます。Mamireから開いた場合は起動時の接続情報を引き継ぎます。Mamireは接続の有効期限が近づくと、自動更新を試みます。起動時や使用中にSunoが再認証を求めた場合は、Mamireの内蔵ブラウザでログイン画面が開きます。使用中に同じ認証切れで繰り返し開くことはありません。閉じた場合はMamireの設定から再ログインできます。
 
 - **曲を参考にする**　下の曲名を右クリックして「この曲でTakumiに依頼」を選びます。
 - **白紙から始める**　Mamireの余白を右クリックして「Takumiで新規曲依頼」を選びます。
