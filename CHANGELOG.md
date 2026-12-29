@@ -2,10 +2,11 @@
 
 [日本語](README.md) · [English](README.en.md)
 
-2026-12-16 · Windows x64 · 主な変更 / Selected changes
+2026-12-29 · Windows x64 · 主な変更 / Selected changes
 
 | Version | 日本語 | English |
 |---|---|---|
+| [0.0.90](releases/v0.0.90/RELEASE.md) | メイン画面のホイールで音量を2ポイントずつ調整できます。字幕の認識言語を設定できるようになり、別窓では字幕の下に原詞も表示します。SRTの再生成中は赤い★にカーソルを合わせると進行状況を確認できます。 | Scroll in the main window to adjust volume in steps of two. Choose the transcription language in settings and view original lyrics below subtitles in the separate window. Hover over the red star to check SRT regeneration progress. |
 | [0.0.85](releases/v0.0.85/RELEASE.md) | 認証の期限前に自動更新を試行。再ログインが必要な間はTakumiで作成・再送を一時停止 | Try to renew the session before expiry. Pause creation and retries in Takumi while sign-in is required |
 | [0.0.83](releases/v0.0.83/RELEASE.md) | 作曲前にアカウントを確認。曲IDを受け取れなかった依頼は手動でのみ再送 | Verify the account before submitting. Requests without song IDs now require an explicit retry |
 | [0.0.82](releases/v0.0.82/RELEASE.md) | Takumiで作曲モデルを選択・保存。Mamireからプランとモデル情報を引き継ぎ、再認証の自動表示を起動時の一度に限定 | Choose and remember a model in Takumi. Share plan and model details from Mamire and limit automatic reauthorization prompts to once at startup |

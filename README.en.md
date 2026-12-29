@@ -1,8 +1,8 @@
 # SunoMamire-Win + SunoTakumi-Simple
 
-[日本語](README.md) · [Automatic subtitles](docs/SRT.en.md) · [Change log](CHANGELOG.md) · [v0.0.85](releases/v0.0.85/RELEASE.md)
+[日本語](README.md) · [Automatic subtitles](docs/SRT.en.md) · [Change log](CHANGELOG.md) · [v0.0.90](releases/v0.0.90/RELEASE.md)
 
-**[Download for Windows · v0.0.85 (x64 ZIP)](https://github.com/cyfomix-ui/SunoMamire/releases/download/v0.0.85/SunoMamire-Win-v0.0.85-win-x64.zip)** · [All releases](https://github.com/cyfomix-ui/SunoMamire/releases)
+**[Download for Windows · v0.0.90 (x64 ZIP)](https://github.com/cyfomix-ui/SunoMamire/releases/download/v0.0.90/SunoMamire-Win-v0.0.90-win-x64.zip)** · [All releases](https://github.com/cyfomix-ui/SunoMamire/releases)
 
 Listen to your Suno songs with synchronized lyrics in **Mamire**, then open **Takumi** to draft your next song. Both Windows apps run from one executable. This is an independent client unaffiliated with Suno.
 
@@ -16,7 +16,7 @@ Left: Mamire playing [“This Wait Time II” by Cyfomix](https://suno.com/@cyfo
 ## Install
 
 1. We recommend Windows 11 x64. Install the [WebView2 Evergreen Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/) if missing.
-2. Under **Releases → v0.0.85 → Assets** on GitHub, choose `SunoMamire-Win-v0.0.85-win-x64.zip` and extract all files. If you already extracted the package, continue below.
+2. Under **Releases → v0.0.90 → Assets** on GitHub, choose `SunoMamire-Win-v0.0.90-win-x64.zip` and extract all files. If you already extracted the package, continue below.
 3. Double-click `SunoMamire-Win.exe`. Playback and composition require neither Python nor a separate .NET installation. To update, close both apps and extract the new release to a fresh folder.
 
 ## Language and updates

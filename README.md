@@ -1,8 +1,8 @@
 # SunoMamire-Win ＋ SunoTakumi-Simple
 
-[English](README.en.md) · [自動字幕のセットアップ](docs/SRT.md) · [更新履歴](CHANGELOG.md) · [v0.0.85](releases/v0.0.85/RELEASE.md)
+[English](README.en.md) · [自動字幕のセットアップ](docs/SRT.md) · [更新履歴](CHANGELOG.md) · [v0.0.90](releases/v0.0.90/RELEASE.md)
 
-**[Windows版をダウンロード · v0.0.85 (x64 ZIP)](https://github.com/cyfomix-ui/SunoMamire/releases/download/v0.0.85/SunoMamire-Win-v0.0.85-win-x64.zip)** · [リリース一覧](https://github.com/cyfomix-ui/SunoMamire/releases)
+**[Windows版をダウンロード · v0.0.90 (x64 ZIP)](https://github.com/cyfomix-ui/SunoMamire/releases/download/v0.0.90/SunoMamire-Win-v0.0.90-win-x64.zip)** · [リリース一覧](https://github.com/cyfomix-ui/SunoMamire/releases)
 
 Sunoの曲を歌詞と一緒に楽しみ、気に入った曲から次の曲のアイデアを練るためのWindowsアプリです。再生用の **Mamire** と作曲用の **Takumi** を1本のEXEにまとめています。Suno公式アプリではありません。
 
@@ -16,7 +16,7 @@ Sunoの曲を歌詞と一緒に楽しみ、気に入った曲から次の曲の�
 ## インストール
 
 1. Windows 11 x64を推奨します。[WebView2 Evergreen ランタイム](https://developer.microsoft.com/ja-jp/microsoft-edge/webview2/) がない場合は先にインストールします。
-2. GitHubの **Releases → v0.0.85 → Assets** で配布用の `SunoMamire-Win-v0.0.85-win-x64.zip` を選び、任意のフォルダーにすべて展開します。展開済みの方は次へ進んでください。
+2. GitHubの **Releases → v0.0.90 → Assets** で配布用の `SunoMamire-Win-v0.0.90-win-x64.zip` を選び、任意のフォルダーにすべて展開します。展開済みの方は次へ進んでください。
 3. `SunoMamire-Win.exe` をダブルクリックします。通常の再生や作曲にPythonや別途の.NETインストールは不要です。更新時は両アプリを終了し、新版を別フォルダーに展開してください。
 
 ## 表示言語とアップデート
